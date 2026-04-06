@@ -1,0 +1,25 @@
+.click-spark-container {
+  overflow: hidden;
+}
+
+.click-spark-particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--spark-color, #c8a45c);
+  pointer-events: none;
+  animation: sparkMove 0.6s ease-out forwards;
+  z-index: 9999;
+}
+
+@keyframes sparkMove {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) scale(0);
+  }
+}

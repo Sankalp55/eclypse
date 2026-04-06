@@ -1,0 +1,12 @@
+.scroll-reveal {
+  opacity: 0;
+  filter: blur(6px);
+  transition: opacity ease, transform ease, filter ease;
+  will-change: opacity, transform, filter;
+}
+
+.scroll-reveal.scroll-reveal-visible {
+  opacity: 1;
+  transform: none !important;
+  filter: blur(0);
+}
